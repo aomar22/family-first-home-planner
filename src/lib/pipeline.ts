@@ -10,10 +10,10 @@ export async function planRequest(input: Partial<unknown>): Promise<PlanResult> 
   if (!validationResult.success) {
     const errors: string[] = [];
     
-    if (validationResult.error && "errors" in validationResult.error && Array.isArray(validationResult.error.errors)) {
-      errors.push(...validationResult.error.errors.map((e: any) => `${e.path.join(".")}: ${e.message}`));
-    } else {
-      errors.push("Validation failed");
+    // Use Zod 4 standard 'issues' format
+    for (const issue of validationResult.error.issues) {
+      const path = issue.path.length > 0 ? issue.path.join(".") : "root";
+      errors.push(`${path}: ${issue.message}`);
     }
     
     return {

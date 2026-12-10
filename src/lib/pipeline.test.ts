@@ -98,4 +98,21 @@ describe("Plan Pipeline", () => {
     const result2 = await planRequest(altFundingInput);
     assert.strictEqual(result1.calculated.downPaymentFundsAvailable, result2.calculated.downPaymentFundsAvailable);
   });
+
+  test("Validation errors use standard Zod 4 'issues' format", async () => {
+    const badInput = {
+      ...validSampleInput,
+      buyers: [
+        { id: "parent1", role: "parent" as const, firstTimeBuyer: false, ownershipShare: 40 },
+        { id: "child1", role: "child" as const, firstTimeBuyer: true, ownershipShare: 40 },
+      ]
+    };
+    const result = await planRequest(badInput);
+    assert.strictEqual(result.validationPassed, false);
+    assert.ok(result.validationErrors.length > 0);
+    // Should contain path information and message, extracted from Zod 4 issues
+    const errorMsg = result.validationErrors[0];
+    assert.ok(typeof errorMsg === 'string', 'Error should be a string');
+    assert.ok(errorMsg.includes(':'), 'Error should include path:message format');
+  });
 });
