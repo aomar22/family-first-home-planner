@@ -39,7 +39,7 @@ export function calcFhsaProjection(
 
   for (let month = 1; month <= monthsToTarget; month++) {
     // Reset year counter when entering a new year
-    const yearForThisMonth = Math.floor((month - 1) / 12) + 1;
+    const yearForThisMonth = Math.floor((month - 1) / RULES.dateCalculation.monthsPerYear) + 1;
     if (yearForThisMonth > currentYear) {
       currentYear = yearForThisMonth;
       currentYearContributed = 0;
@@ -82,7 +82,7 @@ export function calcMonthsToTarget(
   const currentDate = new Date(currentYear, currentMonth - 1, 1);
   const targetDate = new Date(targetYear, targetMonth - 1, 1);
   const diffTime = targetDate.getTime() - currentDate.getTime();
-  const diffMonths = Math.round(diffTime / (1000 * 60 * 60 * 24 * 30.44));
+  const diffMonths = Math.round(diffTime / (1000 * 60 * 60 * 24 * RULES.dateCalculation.averageDaysPerMonth));
   return Math.max(1, diffMonths);
 }
 

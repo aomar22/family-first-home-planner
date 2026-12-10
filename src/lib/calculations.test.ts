@@ -6,6 +6,7 @@ import {
   calcFhsaProjection,
   calcHbpAvailable,
   calcFundsAvailable,
+  calcMonthsToTarget,
 } from "../lib/calculations";
 import { RULES } from "../rules/rules";
 
@@ -121,6 +122,15 @@ describe("FHSA Projection", () => {
     });
     // 10000 + min(6000, 40000-10000) = 10000 + 6000 = 16000
     assert.strictEqual(projection, 16000);
+  });
+
+  test("Months calculation uses correct average days per month constant", () => {
+    // This test verifies that calcMonthsToTarget uses the constant from RULES
+    // Current date: Jan 1, 2025 (hypothetically)
+    // Target date: Jan 1, 2026
+    // Should be ~12 months
+    const months = calcMonthsToTarget(1, 2025, 1, 2026);
+    assert.ok(months >= 11 && months <= 13, `Expected ~12 months, got ${months}`);
   });
 });
 

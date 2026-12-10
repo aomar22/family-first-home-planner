@@ -46,4 +46,8 @@ export const RULES = {
     homeInspection: 500,
     otherAdjustments: 1500,
   },
+  dateCalculation: {
+    averageDaysPerMonth: 30.44,
+    monthsPerYear: 12,
+  },
 } as const;
