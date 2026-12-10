@@ -33,24 +33,30 @@ export function calcFhsaProjection(
   limits: { annualLimit: number; lifetimeLimit: number }
 ): number {
   let balance = currentBalance;
-  let projectedContribution = 0;
+  let totalContributed = 0;
+  let currentYearContributed = 0;
+  let currentYear = 1;
 
   for (let month = 1; month <= monthsToTarget; month++) {
-    // Calculate how much room exists in the year
-    const yearProgress = ((month - 1) % 12) + 1; // 1-12 within year
-    const annualContributions = Math.min(
-      monthlyContribution * yearProgress,
-      limits.annualLimit
-    );
-
-    projectedContribution += monthlyContribution;
-    if (projectedContribution > limits.lifetimeLimit) {
-      projectedContribution = limits.lifetimeLimit;
-      break;
+    // Reset year counter when entering a new year
+    const yearForThisMonth = Math.floor((month - 1) / 12) + 1;
+    if (yearForThisMonth > currentYear) {
+      currentYear = yearForThisMonth;
+      currentYearContributed = 0;
     }
+
+    // Calculate how much can be contributed this month
+    const availableThisYear = limits.annualLimit - currentYearContributed;
+    const availableLifetime = limits.lifetimeLimit - totalContributed;
+    const contribution = Math.min(monthlyContribution, availableThisYear, availableLifetime);
+
+    if (contribution <= 0 && availableLifetime <= 0) break; // No more lifetime room
+    
+    totalContributed += contribution;
+    currentYearContributed += contribution;
   }
 
-  balance += Math.min(projectedContribution, limits.lifetimeLimit);
+  balance += totalContributed;
   return balance;
 }
 

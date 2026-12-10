@@ -94,6 +94,17 @@ describe("FHSA Projection", () => {
     assert.ok(projection <= RULES.fhsa.lifetimeLimit);
   });
 
+  test("FHSA $1000/month for 24 months respects annual limits", () => {
+    // Year 1: 12 * $1000 = $12,000, but annual limit is $8,000, so only $8,000
+    // Year 2: 12 * $1000 = $12,000, but annual limit is $8,000, so only $8,000
+    // Total: $16,000
+    const projection = calcFhsaProjection(0, 1000, 24, {
+      annualLimit: RULES.fhsa.annualLimit,
+      lifetimeLimit: RULES.fhsa.lifetimeLimit,
+    });
+    assert.strictEqual(projection, 16000);
+  });
+
   test("FHSA never exceeds lifetime limit", () => {
     // 60 months (5 years), monthly $1000 would be 60000, but limited to 40000
     const projection = calcFhsaProjection(0, 1000, 60, {
