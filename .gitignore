@@ -1,0 +1,13 @@
+@"
+node_modules
+.next
+.env*
+!.env.example
+.vercel
+"@ | Out-File -Encoding utf8 .gitignore
+*.tsbuildinfo
+
+COMPLETION_SUMMARY.md
+MANIFEST.md
+INDEX.md
+IMPLEMENTATION.md

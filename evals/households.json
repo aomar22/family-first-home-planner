@@ -1,0 +1,279 @@
+[
+  {
+    "name": "Single Child FTB",
+    "targetHomePrice": 450000,
+    "homeInToronto": false,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 100
+      }
+    ],
+    "childFhsaOpen": true,
+    "childFhsaBalance": 8000,
+    "childFhsaMonthlyContribution": 500,
+    "childRrspAvailable": 50000,
+    "otherSavings": 60000,
+    "parentGift": 0,
+    "targetPurchaseMonth": 6,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "not_sure",
+    "financingPreference": "not_sure",
+    "language": "en"
+  },
+  {
+    "name": "Couple with Parental Gift",
+    "targetHomePrice": 650000,
+    "homeInToronto": true,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 50
+      },
+      {
+        "id": "buyer-2",
+        "role": "spouse_of_child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 50
+      }
+    ],
+    "childFhsaOpen": true,
+    "childFhsaBalance": 0,
+    "childFhsaMonthlyContribution": 800,
+    "childRrspAvailable": 120000,
+    "otherSavings": 80000,
+    "parentGift": 100000,
+    "targetPurchaseMonth": 9,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "yes",
+    "financingPreference": "conventional",
+    "language": "en"
+  },
+  {
+    "name": "Parent on Title",
+    "targetHomePrice": 550000,
+    "homeInToronto": false,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 50
+      },
+      {
+        "id": "buyer-2",
+        "role": "parent",
+        "firstTimeBuyer": false,
+        "ownershipShare": 50
+      }
+    ],
+    "childFhsaOpen": true,
+    "childFhsaBalance": 16000,
+    "childFhsaMonthlyContribution": 1000,
+    "childRrspAvailable": 90000,
+    "otherSavings": 50000,
+    "parentGift": 75000,
+    "targetPurchaseMonth": 3,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "yes",
+    "financingPreference": "not_sure",
+    "language": "en"
+  },
+  {
+    "name": "Minimum Down Payment",
+    "targetHomePrice": 300000,
+    "homeInToronto": true,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 100
+      }
+    ],
+    "childFhsaOpen": false,
+    "childFhsaBalance": 0,
+    "childFhsaMonthlyContribution": 0,
+    "childRrspAvailable": 30000,
+    "otherSavings": 15000,
+    "parentGift": 20000,
+    "targetPurchaseMonth": 12,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "not_sure",
+    "financingPreference": "not_sure",
+    "language": "en"
+  },
+  {
+    "name": "High-Price Toronto Home",
+    "targetHomePrice": 1200000,
+    "homeInToronto": true,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 50
+      },
+      {
+        "id": "buyer-2",
+        "role": "spouse_of_child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 50
+      }
+    ],
+    "childFhsaOpen": true,
+    "childFhsaBalance": 32000,
+    "childFhsaMonthlyContribution": 1600,
+    "childRrspAvailable": 250000,
+    "otherSavings": 150000,
+    "parentGift": 200000,
+    "targetPurchaseMonth": 8,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "yes",
+    "financingPreference": "conventional",
+    "language": "en"
+  },
+  {
+    "name": "FHSA Maxed Out",
+    "targetHomePrice": 500000,
+    "homeInToronto": false,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 100
+      }
+    ],
+    "childFhsaOpen": true,
+    "childFhsaBalance": 40000,
+    "childFhsaMonthlyContribution": 0,
+    "childRrspAvailable": 60000,
+    "otherSavings": 70000,
+    "parentGift": 50000,
+    "targetPurchaseMonth": 5,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "not_sure",
+    "financingPreference": "not_sure",
+    "language": "en"
+  },
+  {
+    "name": "Three Buyers Mixed FTB",
+    "targetHomePrice": 800000,
+    "homeInToronto": true,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 50
+      },
+      {
+        "id": "buyer-2",
+        "role": "parent",
+        "firstTimeBuyer": false,
+        "ownershipShare": 30
+      },
+      {
+        "id": "buyer-3",
+        "role": "spouse_of_child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 20
+      }
+    ],
+    "childFhsaOpen": true,
+    "childFhsaBalance": 8000,
+    "childFhsaMonthlyContribution": 1200,
+    "childRrspAvailable": 180000,
+    "otherSavings": 100000,
+    "parentGift": 150000,
+    "targetPurchaseMonth": 7,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "yes",
+    "financingPreference": "conventional",
+    "language": "en"
+  },
+  {
+    "name": "No FHSA, All HBP",
+    "targetHomePrice": 400000,
+    "homeInToronto": false,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 100
+      }
+    ],
+    "childFhsaOpen": false,
+    "childFhsaBalance": 0,
+    "childFhsaMonthlyContribution": 0,
+    "childRrspAvailable": 65000,
+    "otherSavings": 20000,
+    "parentGift": 40000,
+    "targetPurchaseMonth": 4,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "not_sure",
+    "financingPreference": "not_sure",
+    "language": "en"
+  },
+  {
+    "name": "Rural Property",
+    "targetHomePrice": 250000,
+    "homeInToronto": false,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 60
+      },
+      {
+        "id": "buyer-2",
+        "role": "spouse_of_child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 40
+      }
+    ],
+    "childFhsaOpen": true,
+    "childFhsaBalance": 12000,
+    "childFhsaMonthlyContribution": 400,
+    "childRrspAvailable": 40000,
+    "otherSavings": 25000,
+    "parentGift": 30000,
+    "targetPurchaseMonth": 2,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "yes",
+    "financingPreference": "not_sure",
+    "language": "en"
+  },
+  {
+    "name": "High Savings, No Gift",
+    "targetHomePrice": 700000,
+    "homeInToronto": true,
+    "buyers": [
+      {
+        "id": "buyer-1",
+        "role": "child",
+        "firstTimeBuyer": true,
+        "ownershipShare": 100
+      }
+    ],
+    "childFhsaOpen": true,
+    "childFhsaBalance": 32000,
+    "childFhsaMonthlyContribution": 1600,
+    "childRrspAvailable": 200000,
+    "otherSavings": 300000,
+    "parentGift": 0,
+    "targetPurchaseMonth": 10,
+    "targetPurchaseYear": 2026,
+    "parentsHaveWill": "yes",
+    "financingPreference": "not_sure",
+    "language": "en"
+  }
+]
+
