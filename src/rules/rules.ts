@@ -1,5 +1,5 @@
 export const RULES = {
-  lastVerified: "2026-12-10",
+  lastVerified: "NOT VERIFIED",
   fhsa: {
     annualLimit: 8000,
     lifetimeLimit: 40000,
@@ -29,10 +29,13 @@ export const RULES = {
   },
   torontoMLTT: {
     brackets: [
-      { upTo: 55000, rate: 0.0 },
-      { upTo: 400000, rate: 0.0025 },
-      { upTo: 2000000, rate: 0.01 },
-      { upTo: Infinity, rate: 0.015 },
+      { upTo: 55000, rate: 0.005 },
+      { upTo: 250000, rate: 0.01 },
+      { upTo: 400000, rate: 0.015 },
+      { upTo: 2000000, rate: 0.02 },
+      { upTo: 3000000, rate: 0.025 },
+      // TODO: April 2026 tier structure above $3M not yet verified
+      { upTo: Infinity, rate: 0.025 },
     ],
     firstTimeRefundMax: 4475,
     source:

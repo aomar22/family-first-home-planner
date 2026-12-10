@@ -38,15 +38,23 @@ describe("LTT Calculations", () => {
 
   test("Toronto MLTT: $400,000 property", () => {
     const tax = calcLTT(400000, RULES.torontoMLTT.brackets);
-    // 55000*0% + 345000*0.25% = 0 + 862.5 = 862.5
-    assert.strictEqual(tax, 862.5);
+    // 55000*0.5% + (250000-55000)*1% + (400000-250000)*1.5%
+    // 275 + 1950 + 2250 = 4475
+    assert.strictEqual(tax, 4475);
   });
 
   test("Toronto MLTT: $900,000 property", () => {
     const tax = calcLTT(900000, RULES.torontoMLTT.brackets);
-    // 55000*0% + 345000*0.25% + 500000*1%
-    // 0 + 862.5 + 5000 = 5862.5
-    assert.strictEqual(tax, 5862.5);
+    // 55000*0.5% + 195000*1% + 150000*1.5% + 500000*2%
+    // 275 + 1950 + 2250 + 10000 = 14475
+    assert.strictEqual(tax, 14475);
+  });
+
+  test("Toronto MLTT matches Ontario up to $3M: 0.5/1/1.5/2/2.5% brackets", () => {
+    const tax = calcLTT(2500000, RULES.torontoMLTT.brackets);
+    // Should match Ontario: 55000*0.5% + 195000*1% + 150000*1.5% + 1600000*2% + 500000*2.5%
+    // 275 + 1950 + 2250 + 32000 + 12500 = 48975
+    assert.strictEqual(tax, 48975);
   });
 });
 
