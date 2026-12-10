@@ -94,6 +94,28 @@ let failCount = 0;
       console.log(
         `   Total Funds Available: $${calculations.fundsAvailable.toLocaleString("en-US")}`
       );
+
+      // Validate expected totals if present
+      if (household.expectedDownPaymentFundsMin && household.expectedDownPaymentFundsMax) {
+        if (
+          calculations.downPaymentFundsAvailable >= household.expectedDownPaymentFundsMin &&
+          calculations.downPaymentFundsAvailable <= household.expectedDownPaymentFundsMax
+        ) {
+          console.log(
+            `   Expected Range: $${household.expectedDownPaymentFundsMin.toLocaleString("en-US")}-$${household.expectedDownPaymentFundsMax.toLocaleString("en-US")} ✅`
+          );
+        } else {
+          console.log(
+            `   ⚠️ Outside expected range: $${household.expectedDownPaymentFundsMin.toLocaleString("en-US")}-$${household.expectedDownPaymentFundsMax.toLocaleString("en-US")}`
+          );
+        }
+      }
+
+      // Show future purchase date if present
+      if (household.futureDate) {
+        console.log(`   Target Purchase: ${household.futureDate}`);
+      }
+
       console.log(`   ✅ PASS\n`);
     } catch (error) {
       failCount++;

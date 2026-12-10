@@ -21,7 +21,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "not_sure",
     "financingPreference": "not_sure",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 110000,
+    "expectedDownPaymentFundsMax": 115000,
+    "futureDate": "2026-06"
   },
   {
     "name": "Couple with Parental Gift",
@@ -51,7 +54,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "yes",
     "financingPreference": "conventional",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 220000,
+    "expectedDownPaymentFundsMax": 230000,
+    "futureDate": "2026-09"
   },
   {
     "name": "Parent on Title",
@@ -81,7 +87,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "yes",
     "financingPreference": "not_sure",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 190000,
+    "expectedDownPaymentFundsMax": 195000,
+    "futureDate": "2026-03"
   },
   {
     "name": "Minimum Down Payment",
@@ -105,7 +114,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "not_sure",
     "financingPreference": "not_sure",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 60000,
+    "expectedDownPaymentFundsMax": 62000,
+    "futureDate": "2026-12"
   },
   {
     "name": "High-Price Toronto Home",
@@ -135,7 +147,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "yes",
     "financingPreference": "conventional",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 405000,
+    "expectedDownPaymentFundsMax": 410000,
+    "futureDate": "2026-08"
   },
   {
     "name": "FHSA Maxed Out",
@@ -159,7 +174,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "not_sure",
     "financingPreference": "not_sure",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 210000,
+    "expectedDownPaymentFundsMax": 215000,
+    "futureDate": "2026-05"
   },
   {
     "name": "Three Buyers Mixed FTB",
@@ -195,7 +213,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "yes",
     "financingPreference": "conventional",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 295000,
+    "expectedDownPaymentFundsMax": 300000,
+    "futureDate": "2026-07"
   },
   {
     "name": "No FHSA, All HBP",
@@ -219,7 +240,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "not_sure",
     "financingPreference": "not_sure",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 115000,
+    "expectedDownPaymentFundsMax": 120000,
+    "futureDate": "2026-04"
   },
   {
     "name": "Rural Property",
@@ -249,7 +273,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "yes",
     "financingPreference": "not_sure",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 100000,
+    "expectedDownPaymentFundsMax": 105000,
+    "futureDate": "2026-02"
   },
   {
     "name": "High Savings, No Gift",
@@ -273,7 +300,10 @@
     "targetPurchaseYear": 2026,
     "parentsHaveWill": "yes",
     "financingPreference": "not_sure",
-    "language": "en"
+    "language": "en",
+    "expectedDownPaymentFundsMin": 375000,
+    "expectedDownPaymentFundsMax": 380000,
+    "futureDate": "2026-10"
   }
 ]
 
