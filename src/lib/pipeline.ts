@@ -40,6 +40,7 @@ export async function planRequest(input: Partial<unknown>): Promise<PlanResult> 
   const advisorBrief = generateAdvisorBrief(validatedInput, calculated);
 
   // Result structure (LLM explanation will be added separately)
+  // Note: checksPassedBadge is set to "needs_review" until a comprehensive output validator is implemented
   const result: PlanResult = {
     input: validatedInput,
     calculated,
@@ -49,7 +50,7 @@ export async function planRequest(input: Partial<unknown>): Promise<PlanResult> 
     llmExplanation: null,
     validationPassed: true,
     validationErrors: [],
-    checksPassedBadge: "passed",
+    checksPassedBadge: "needs_review",
   };
 
   return result;

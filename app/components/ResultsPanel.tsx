@@ -34,11 +34,6 @@ export default function ResultsPanel({ result, language }: ResultsPanelProps) {
     },
   ];
 
-  const badge =
-    result.checksPassedBadge === "passed"
-      ? { text: language === "en" ? "✅ Checks Passed" : "✅ اجتياز الفحوصات", color: "bg-green-100 text-green-800" }
-      : { text: language === "en" ? "⚠️ Needs Advisor Review" : "⚠️ يتطلب مراجعة المستشار", color: "bg-yellow-100 text-yellow-800" };
-
   return (
     <div className="space-y-6">
       {/* Validation Errors */}
@@ -57,10 +52,10 @@ export default function ResultsPanel({ result, language }: ResultsPanelProps) {
 
       {result.validationPassed && (
         <>
-          {/* Badge */}
-          <div className={`inline-block rounded-full px-3 py-1 text-sm font-semibold ${badge.color}`}>
+          {/* Badge hidden until output validator exists */}
+          {/* <div className={`inline-block rounded-full px-3 py-1 text-sm font-semibold ${badge.color}`}>
             {badge.text}
-          </div>
+          </div> */}
 
           {/* Numbers Panel */}
           <NumbersPanel calculated={result.calculated} language={language} />

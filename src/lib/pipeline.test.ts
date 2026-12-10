@@ -115,4 +115,11 @@ describe("Plan Pipeline", () => {
     assert.ok(typeof errorMsg === 'string', 'Error should be a string');
     assert.ok(errorMsg.includes(':'), 'Error should include path:message format');
   });
+
+  test("Badge should not show 'Checks Passed' until validator exists", async () => {
+    const result = await planRequest(validSampleInput);
+    assert.strictEqual(result.validationPassed, true);
+    // Badge should NOT be "passed" - should indicate needs review or be null
+    assert.notStrictEqual(result.checksPassedBadge, "passed");
+  });
 });
